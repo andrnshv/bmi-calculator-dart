@@ -39,3 +39,18 @@ void hitungBMI(double tinggiCm, double beratKg, List<Map<String, dynamic>> riway
     'kategori': kategori 
   });
 }
+
+void tampilkanRiwayat(List<Map<String, dynamic>> riwayat) {
+  print("=== Riwayat Perhitungan BMI ===");
+  
+  // Menggunakan perulangan (looping) untuk menampilkan isi List
+  for (var i = 0; i < riwayat.length; i++) {
+    var item = riwayat[i];
+    print("Data ke-${i + 1}:");
+    print("- Berat: ${item['berat']} kg");
+    print("- Tinggi: ${item['tinggi']} cm");
+    print("- Skor BMI: ${item['bmi']}");
+    print("- Kategori: ${item['kategori']}");
+    print("----------------------------");
+  }
+}
